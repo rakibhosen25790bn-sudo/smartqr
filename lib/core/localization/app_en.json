@@ -1,0 +1,107 @@
+{
+    "app_name": "SmartQr",
+  
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "forgot_password": "Forgot Password",
+    "continue_with_google": "Continue with Google",
+    "continue_with_apple": "Continue with Apple",
+  
+    "mode_1": "Mode 1",
+    "mode_2": "Mode 2",
+    "mode_3": "Mode 3",
+  
+    "profile": "Profile",
+    "my_account": "My Account",
+    "subscription": "Subscription",
+    "qr_save": "QR Save",
+    "settings": "Settings",
+    "security": "Security",
+    "logout": "Logout",
+  
+    "change_password": "Change Password",
+    "biometric_lock": "Biometric Lock",
+    "fingerprint": "Fingerprint",
+    "face_unlock": "Face Unlock",
+    "app_lock": "App Lock",
+    "auto_lock_timer": "Auto Lock Timer",
+  
+    "storage_location": "Storage Location",
+    "internal_storage": "Internal Storage",
+    "sd_card": "SD Card",
+  
+    "language": "Language",
+    "auto_detect": "Auto Detect",
+  
+    "privacy_policy": "Privacy Policy",
+    "terms_conditions": "Terms & Conditions",
+    "support": "Support",
+  
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "share": "Share",
+    "open": "Open",
+    "copy": "Copy",
+    "cancel": "Cancel",
+  
+    "search": "Search",
+    "sort": "Sort",
+    "filter": "Filter",
+  
+    "favorites": "Favorites",
+    "recent": "Recent",
+    "trash": "Trash",
+  
+    "total_storage_used": "Total Storage Used",
+    "storage_analysis": "Storage Analysis",
+  
+    "uploading": "Uploading...",
+    "uploaded": "Uploaded",
+    "pending_sync": "Pending Sync",
+    "upload_failed": "Upload Failed",
+    "retry": "Retry",
+  
+    "scan_qr": "Scan QR",
+    "scan_history": "Scan History",
+  
+    "qr_preview": "QR Preview",
+    "qr_type": "QR Type",
+    "created_date": "Created Date",
+    "last_updated": "Last Updated",
+  
+    "free_plan": "Free Plan",
+    "premium_plan": "Premium Plan",
+  
+    "upgrade_to_premium": "Upgrade to Premium",
+    "renew_subscription": "Renew Subscription",
+    "cancel_subscription": "Cancel Subscription",
+  
+    "active": "Active",
+    "pending": "Pending",
+    "expired": "Expired",
+  
+    "help_center": "Help Center",
+    "report_problem": "Report a Problem",
+    "feature_request": "Feature Request",
+    "contact_support": "Contact Support",
+    "live_chat": "Live Chat",
+    "app_guide": "App Guide",
+  
+    "confirm_logout": "Are you sure you want to logout?",
+    "yes": "Yes",
+    "no": "No",
+  
+    "light_theme": "Light Theme",
+    "dark_theme": "Dark Theme",
+  
+    "online": "Online",
+    "offline": "Offline",
+  
+    "synced": "Synced",
+    "waiting_for_connection": "Waiting for connection...",
+    "reconnecting": "Reconnecting..."
+  }
+  
